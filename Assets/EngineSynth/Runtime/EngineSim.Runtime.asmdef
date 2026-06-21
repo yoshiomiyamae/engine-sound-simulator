@@ -1,0 +1,16 @@
+{
+    "name": "EngineSim.Runtime",
+    "rootNamespace": "EngineSim.Runtime",
+    "references": [
+        "EngineSim.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

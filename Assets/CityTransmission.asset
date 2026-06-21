@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff3ef1b0509f28d489c21b48b4c1575d, type: 3}
+  m_Name: CityTransmission
+  m_EditorClassIdentifier: EngineSim.Runtime::EngineSim.Runtime.TransmissionAsset
+  gearRatios:
+  - 2.8
+  - 1.902
+  - 1.308
+  - 1
+  - 0.759
+  finalDrive: 6.2
+  driveEfficiency: 0.9
+  shiftUpRpm: 10000
+  shiftDownRpm: 4500
+  coastDownshiftRpm: 5500
+  coastThrottle: 0.392
+  shiftCooldownSeconds: 0.6
+  mass: 1200
+  dragCoefficient: 0.55
+  rollingResistance: 250
+  wheelRadius: 0.3
+  maxBrakeForce: 9000
+  flywheelInertia: 0.1

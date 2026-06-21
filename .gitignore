@@ -1,0 +1,38 @@
+# ---- .NET（dev/ のテスト・レンダラー）----
+bin/
+obj/
+
+# ---- Unity 生成物 ----
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+[Bb]uild/
+[Bb]uilds/
+crashlytics-build.properties
+sysinfo.txt
+
+# Unity が asmdef から自動生成する VS プロジェクト／ソリューション。
+# ルート直下のみ無視し、dev/ 配下の手書き csproj は残す（先頭スラッシュで root にアンカー）。
+/*.csproj
+/*.sln
+*.unityproj
+*.suo
+*.user
+*.userprefs
+
+# Unity エディタで焼く試聴プレビュー（再生成物）
+/Assets/EngineSynth/Preview/
+
+# ---- 試聴用WAV（レンダラーで再生成可能）----
+out/
+
+# ---- IDE / OS ----
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

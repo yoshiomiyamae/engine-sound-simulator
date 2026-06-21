@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f3535088e53d1341b724a49e23f2061, type: 3}
+  m_Name: EngineModel NA
+  m_EditorClassIdentifier: EngineSim.Runtime::EngineSim.Runtime.EngineModelAsset
+  cylinders: 4
+  fourStroke: 1
+  idleRpm: 900
+  redlineRpm: 6500
+  maxTorque: 200
+  peakTorqueRpm: 4000
+  engineBrakingTorque: 110
+  dryMix: 0.366
+  resonances:
+  - frequencyHz: 90
+    q: 2.5
+    gain: 1
+  - frequencyHz: 600
+    q: 4
+    gain: 0.8
+  - frequencyHz: 2200
+    q: 6
+    gain: 0.5
+  brightnessEnabled: 1
+  brightnessMinCutoffHz: 2000
+  brightnessMaxCutoffHz: 9000
+  outputGain: 0.7
+  rpmVolumeLowGain: 1
+  rpmVolumeHighGain: 1.6
+  rpmVolumeRefRpm: 7000
+  saturationEnabled: 1
+  saturationDrive: 4
+  saturationMix: 0.6
+  exhaustResonanceEnabled: 1
+  exhaustPipeFundamentalHz: 80
+  exhaustResonanceFeedback: 0.666
+  exhaustResonanceDampingHz: 3024
+  exhaustResonanceMix: 0.543
+  mufflerEnabled: 1
+  mufflerLowpassHz: 2000
+  mufflerNotchHz: 200
+  mufflerNotchQ: 3
+  firingPattern: []
+  timingJitter: 0.017
+  amplitudeJitter: 0.016
+  pulseAttackSeconds: 0.0003
+  pulseDecayFraction: 0.35
+  turboEnabled: 0
+  turboMaxBoost: 0.702
+  turboThresholdRpm: 2500
+  turboSpoolRangeRpm: 2500
+  turboSpoolUpSeconds: 0.5
+  turboSpoolDownSeconds: 0.25
+  turboWhistleMinHz: 1800
+  turboWhistleMaxHz: 5500
+  turboWhistleRefRpm: 8000
+  turboWhistleLevel: 0.049
+  turboInductionLevel: 0.105
+  wastegateFlutterLevel: 0.032
+  wastegateFlutterRateHz: 200
+  wastegateThreshold: 0.85
+  blowOffLevel: 0.952
+  blowOffDecaySeconds: 0.25
+  blowOffToneHz: 600
+  blowOffQ: 1
+  blowOffMinBoost: 0.25
+  blowOffLiftThreshold: 0.2
+  overrunPopLevel: 0
+  overrunLoadThreshold: 0.605
+  overrunMinRpm: 2500
+  overrunPopsPerSecond: 14
+  overrunPopToneHz: 250
+  overrunPopQ: 0.8
+  overrunPopDecaySeconds: 0.03
+  overrunRequiresDeceleration: 1
+  overrunDecelThresholdRpmPerSec: 200
+  vtecEnabled: 1
+  vtecEngageRpm: 5000
+  vtecDisengageRpm: 4500
+  vtecCrossfadeSeconds: 0.04
+  vtecRaspToneHz: 3500
+  vtecRaspQ: 1.5
+  vtecRaspLevel: 0.006
+  vtecDriveBoost: 0
+  vtecBrightnessBoostHz: 4000
+  vtecGainBoost: 0.276
+  vtecTorqueBoost: 1
+  revLimitEnabled: 1
+  revLimitRpm: 14000
+  revLimitCutRateHz: 10
+  revLimitCutDuty: 0.5
+  revLimitRpmDrop: 0.1
+  revLimitCutAmp: 0.55
+  revLimitBangLevel: 0
